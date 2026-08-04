@@ -108,5 +108,6 @@ This project was created as part of a React Native internship assignment to prac
 **Marjan Yousafzai**
 
 GitHub: https://github.com/yousafzai05
+
 LinkedIn: https://www.linkedin.com/in/marjan-yousafzai/ 
 
