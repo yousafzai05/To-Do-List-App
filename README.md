@@ -1,50 +1,112 @@
-# Welcome to your Expo app 👋
+# QuickList – To-Do List App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+QuickList is a simple and interactive To-Do List mobile application built with React Native and Expo. It allows users to add tasks, view tasks with serial numbers, delete tasks, and track the total number of tasks.
 
-## Get started
+## Features
 
-1. Install dependencies
+* Add new tasks using the text input
+* Prevents empty tasks from being added
+* Displays tasks in a list with serial numbers
+* Delete tasks with a single tap
+* Shows the total number of tasks
+* Animated UI elements and transitions
+* Responsive mobile-friendly layout
+* Interactive task input and buttons
+* Space-themed visual design
 
-   ```bash
-   npm install
-   ```
+## Technologies Used
 
-2. Start the app
+* React Native
+* Expo
+* JavaScript
+* React Hooks
+* Animated API
+* FlatList
+* StyleSheet
 
-   ```bash
-   npx expo start
-   ```
+## Project Structure
 
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+To-Do-List/
+├── app/
+├── assets/
+├── components/
+├── constants/
+├── android/
+├── package.json
+├── app.json
+├── tsconfig.json
+└── README.md
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Getting Started
 
-## Learn more
+### Prerequisites
 
-To learn more about developing your project with Expo, look at the following resources:
+Make sure you have the following installed:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+* Node.js
+* npm
+* Expo CLI
+* Expo Go app (for testing on a physical device)
 
-## Join the community
+### Installation
 
-Join our community of developers creating universal apps.
+Clone the repository:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+git clone https://github.com/yousafzai05/To-Do-List-App.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd To-Do-List-App
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the Expo development server:
+
+```bash
+npx expo start
+```
+
+You can then scan the QR code using the Expo Go app or run the application on an Android emulator.
+
+## How It Works
+
+1. Enter a task in the input field.
+2. Press the **+ Add Task** button.
+3. The task is added to the task list with a serial number.
+4. Tap the delete button to remove a task.
+5. The total task count automatically updates when tasks are added or deleted.
+
+## Learning Objectives
+
+This project was developed to practice fundamental React Native concepts, including:
+
+* State management using `useState`
+* Side effects using `useEffect`
+* References using `useRef`
+* Handling user input with `TextInput`
+* Event handling with `TouchableOpacity`
+* Rendering lists using `FlatList`
+* Creating animations with the React Native Animated API
+* Styling mobile interfaces using `StyleSheet`
+
+## Assignment
+
+This project was created as part of a React Native internship assignment to practice state management, event handling, list rendering, and basic UI development.
+
+## Developer
+
+**Marjan Yousafzai**
+
+GitHub: https://github.com/yousafzai05
+LinkedIn: https://www.linkedin.com/in/marjan-yousafzai/ 
+
